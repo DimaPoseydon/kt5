@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -51,7 +51,7 @@ namespace ConsoleApp13
         {           
             foreach (var product in products)
             {
-                Console.WriteLine($"Товары в корзине: {product.Name}: {product.Price}");
+                Console.WriteLine($"Товары в корзине: {product.Name}. Цена: {product.Price}");
             }
         }
     }
